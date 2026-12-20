@@ -2,12 +2,12 @@ pipeline {
     agent any
 
     environment {
+        PATH = "/Users/likithd/.docker/bin:${env.PATH}"
         REGISTRY = "localhost:5001"
         IMAGE_NAME = "student-demo-app"
     }
 
     stages {
-
         stage('Checkout Code') {
             steps {
                 checkout scm
